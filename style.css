@@ -1,0 +1,160 @@
+/* General styles */
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(135deg, #89f7fe, #66a6ff);
+  margin: 0;
+  padding: 0;
+  display: flex;
+  height: 100vh;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Container */
+.todo-container {
+  background: #fff;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.2);
+  width: 350px;
+}
+
+h2 {
+  text-align: center;
+  color: #333;
+  margin-bottom: 20px;
+}
+
+/* Input & Button */
+.input-group {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+input[type="text"] {
+  flex: 1;
+  padding: 10px;
+  border: 2px solid #66a6ff;
+  border-radius: 8px;
+  font-size: 16px;
+  outline: none;
+  transition: border-color 0.3s ease;
+}
+
+input[type="text"]:focus {
+  border-color: #004e92;
+}
+
+#add-btn {
+  padding: 10px 15px;
+  background: #004e92;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+#add-btn:hover {
+  background: #003060;
+}
+
+/* Task List */
+ul#task-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  min-height: 100px;
+}
+
+ul#task-list li {
+  background: #f2f2f2;
+  margin-bottom: 10px;
+  padding: 12px 15px;
+  border-radius: 8px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  cursor: move;
+  transition: transform 0.2s;
+}
+
+ul#task-list li.dragging {
+  opacity: 0.5;
+  transform: scale(1.05);
+  background: #e0f7fa;
+}
+
+/* Delete Button */
+.delete-btn {
+  background: #ff4d4f;
+  color: white;
+  border: none;
+  padding: 6px 10px;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.delete-btn:hover {
+  background: #c62828;
+}
+
+/* Dark Mode Styles */
+body.dark {
+  background: linear-gradient(135deg, #232526, #414345);
+}
+
+body.dark .todo-container {
+  background: #1e1e1e;
+  color: #fff;
+}
+
+body.dark input[type="text"] {
+  background: #333;
+  color: #fff;
+  border-color: #555;
+}
+
+body.dark input[type="text"]:focus {
+  border-color: #888;
+}
+
+body.dark #add-btn {
+  background: #444;
+}
+
+body.dark #add-btn:hover {
+  background: #666;
+}
+
+body.dark ul#task-list li {
+  background: #2e2e2e;
+  color: #eee;
+}
+
+body.dark ul#task-list li.dragging {
+  background: #444;
+}
+
+body.dark .delete-btn {
+  background: #e53935;
+}
+
+body.dark .delete-btn:hover {
+  background: #b71c1c;
+}
+
+/* Toggle Button */
+.toggle-dark {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  padding: 8px 12px;
+  background: #000;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
